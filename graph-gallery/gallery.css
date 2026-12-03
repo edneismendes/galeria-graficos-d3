@@ -1,0 +1,28 @@
+.ggrid { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:16px; }
+.gcard { border:1px solid var(--line); border-radius:16px; background:var(--card); overflow:hidden; display:flex; flex-direction:column; transition:border-color .25s, transform .25s; }
+.gcard:hover { border-color:var(--accent); transform:translateY(-3px); }
+.gopen { all:unset; cursor:pointer; display:block; } .gopen:focus-visible { outline:2px solid var(--accent2); outline-offset:-2px; }
+.gthumb { background:#0b0d14; padding:10px; min-height:190px; display:grid; align-items:center; border-bottom:1px solid var(--line); }
+.ginfo { padding:12px 16px 16px; } .ginfo h4 { font-size:1rem; margin:2px 0 4px; } .ginfo p { margin:0; font-size:.82rem; color:var(--muted); line-height:1.5; }
+.gcomp { font-family:var(--mono); font-size:.74rem; color:var(--accent); }
+.gbig { background:#0b0d14; border:1px solid var(--line); border-radius:14px; padding:14px; margin:14px 0; max-width:720px; }
+.tbl { overflow:auto; } .tbl table { width:100%; border-collapse:collapse; font-size:.78rem; } .tbl th, .tbl td { text-align:left; padding:5px 8px; border-bottom:1px solid var(--line); } .tbl th { color:var(--muted); font-weight:600; }
+
+/* decision tree */
+#gal { margin:10px 0 40px; }
+.dtq { margin:0 0 6px; font-size:1.7rem; text-align:center; } .dth { text-align:center; color:var(--muted); max-width:640px; margin:0 auto 22px; }
+.dtmenu { display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:12px; margin-bottom:22px; }
+.dtbtn { display:grid; justify-items:center; gap:8px; padding:16px 10px; border:1px solid var(--line); border-radius:18px; color:var(--fg); cursor:pointer; font:inherit; font-weight:600; font-size:.92rem;
+  background:linear-gradient(135deg, rgba(255,255,255,.08), rgba(255,255,255,.02)); transition:transform .25s, border-color .25s, background .25s; }
+.dtbtn:hover { transform:translateY(-3px); border-color:var(--accent); } .dtbtn:focus-visible { outline:2px solid var(--accent2); outline-offset:2px; }
+.dtbtn[aria-pressed=true] { border-color:var(--accent); background:linear-gradient(135deg, rgba(34,211,238,.22), rgba(167,139,250,.14)); }
+.ico { color:var(--fg); overflow:visible; } .ico .a { fill:var(--accent); fill-opacity:.85; stroke:var(--accent); } .ico .b { fill:var(--accent2); fill-opacity:.85; stroke:var(--accent2); } .ico text.a { fill:var(--accent); }
+.crumbs { display:flex; flex-wrap:wrap; gap:8px; align-items:center; color:var(--muted); font-size:.88rem; margin:6px 0 14px; } .crumbs i { font-style:normal; opacity:.6; }
+.lk { background:none; border:0; color:var(--accent); cursor:pointer; font:inherit; font-size:.85rem; padding:0 6px; } .lk:hover { text-decoration:underline; }
+.dtq2 { border:1px solid var(--line); border-radius:20px; padding:22px; background:var(--card); } .dtq2 h3 { margin:0 0 14px; font-size:1.25rem; }
+.dtopts { display:flex; flex-wrap:wrap; gap:10px; } .dtopt { border:1px solid var(--line); border-radius:99px; padding:10px 20px; background:rgba(255,255,255,.05); color:var(--fg); cursor:pointer; font:inherit; transition:all .2s; }
+.dtopt:hover { background:var(--accent); color:#05070c; border-color:var(--accent); font-weight:700; }
+.dtres { margin:6px 0 12px; }
+.gico { display:grid; place-items:center; min-height:130px; background:radial-gradient(120% 120% at 20% 0%, rgba(34,211,238,.12), transparent 60%), #0b0d14; border-bottom:1px solid var(--line); }
+.dhead { display:flex; gap:16px; align-items:center; margin-bottom:10px; }
+.note span { color:inherit; }

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-l="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Chart Chooser for Databricks Apps · Ednei Mendes</title>
+  <meta name="description" content="A decision tree to pick the right chart, with an icon for every chart type, real São Paulo health data and the SQL and React/TypeScript AppKit code for Databricks Apps." />
+  <link rel="stylesheet" href="/blog/blog.css" />
+  <link rel="stylesheet" href="/graph-gallery/gallery.css" />
+</head>
+<body>
+  <header class="bar">
+    <a class="logo" href="https://edneimendes.com.br/">EM<span>.</span></a>
+    <nav><a href="https://edneimendes.com.br/">Portfolio</a><a href="/blog/">Blog</a></nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button data-lang="en">EN</button><button data-lang="pt">PT</button><button data-lang="es">ES</button>
+    </div>
+  </header>
+  <main>
+    <div class="col">
+      <p class="meta"><a href="https://edneimendes.com.br/">Portfolio</a> · Databricks Apps · AppKit · React</p>
+      <h1><span class="pt">Qual gráfico usar? Um guia para apps do Databricks</span><span class="en">Which chart to use? A guide for Databricks apps</span></h1>
+      <p class="lede pt">Escolha o tipo de dado, responda duas ou três perguntas e veja os gráficos possíveis, cada um com ícone próprio, dados reais de São Paulo e o código em <b>React + TypeScript com o AppKit</b>. A ideia vem do <a href="https://www.data-to-viz.com/" target="_blank" rel="noopener">From Data to Viz</a>; a árvore, os textos, os ícones e as figuras aqui são originais.</p>
+      <p class="lede en">Pick your data type, answer two or three questions and see the possible charts, each with its own icon, real São Paulo data and the code in <b>React + TypeScript with AppKit</b>. The idea comes from <a href="https://www.data-to-viz.com/" target="_blank" rel="noopener">From Data to Viz</a>; the tree, the texts, the icons and the figures here are original.</p>
+      <div class="note">
+        <p class="pt"><b>Como ler.</b> No AppKit, o gráfico recebe um <code>queryKey</code> (o nome do arquivo em <code>config/queries/</code>) e busca o resultado sozinho; não há <code>XAxis</code> nem <code>YAxis</code>, só props como <code>xKey</code> e <code>yKey</code>. As figuras são desenhos em SVG com dados reais e só alguns tipos têm código do AppKit (os que ele suporta); os trechos de código não foram executados em um app real, então confirme as props com <code>npx @databricks/appkit docs</code>.</p>
+        <p class="en"><b>How to read it.</b> In AppKit the chart takes a <code>queryKey</code> (the file name in <code>config/queries/</code>) and fetches the result by itself; there is no <code>XAxis</code> or <code>YAxis</code>, only props such as <code>xKey</code> and <code>yKey</code>. The figures are SVG drawings of real data and only some types have AppKit code (the ones it supports); the code snippets were not run in a real app, so confirm the props with <code>npx @databricks/appkit docs</code>.</p>
+      </div>
+    </div>
+    <div class="wide"><div id="gal"></div></div>
+    <div class="col">
+      <p class="pt">Dados: casos do Sinan por município de São Paulo, o mesmo arquivo do mapa do portfólio. As tabelas e colunas nas consultas são exemplos: ajuste para o seu Unity Catalog.</p>
+      <p class="en">Data: Sinan cases per São Paulo municipality, the same file behind the portfolio map. The tables and columns in the queries are examples: adapt them to your Unity Catalog.</p>
+    </div>
+  </main>
+  <footer>© Ednei Mendes · <a href="https://github.com/edneismendes/portfolio">GitHub</a></footer>
+  <script type="module" src="/graph-gallery/gallery.js"></script>
+</body>
+</html>
